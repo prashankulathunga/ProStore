@@ -1,7 +1,6 @@
 import { ProductListImagePage } from '@/components/shared/product/product-list-image';
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import type { Product } from '@/types';
-import Image from 'next/image';
 
 const ProductCard = ({ product }: { product: Product }) => {
     const newPrice = product.price.toString();
